@@ -138,9 +138,3 @@ and Vercel builds and hosts it for you. No configuration needed.
 ## Tech
 
 Next.js 16 (App Router) · React 19 · Tailwind CSS v4 · TypeScript · lucide-react (icons).
-
-## Experience Gained
-
-- Added a build workflow (`.github/workflows/build.yml`) that lints and builds on every push and PR, plus 1 scheduled run a week (Mondays 07:00 UTC) to catch toolchain drift.
-- Made a broken build visible without spam: a failed run opens 1 deduplicated `build-failure` issue, a green run closes it, and the self-healing pipeline ([Ali0600/self-healing-script](https://github.com/Ali0600/self-healing-script)) picks the issue up.
-- Pinned the first-party `Ali0600/preflight` action to a 40-character commit SHA in `preflight.yml`, so PRs fail on newly introduced CVEs (published security holes in dependencies).
